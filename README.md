@@ -8,8 +8,7 @@
 > interface.
 >
 > All content here uses **generic/sample data only**. No client names, company names, or
-> confidential/production information appear anywhere. Dates and timelines are placeholders —
-> update `[Timeline]` before publishing.
+> confidential/production information appear anywhere.
 >
 > 📍 **New here?** [`docs/README.md`](./docs/README.md) is a documentation map — it answers what
 > this is, how it works, who's involved, and what it depends on, with a suggested reading order
@@ -80,8 +79,6 @@ test coverage across search accuracy, fare-lock integrity, and overbooking preve
 - Focused test design on price/availability integrity — a defect category largely rooted in
   external supplier systems, but still the platform's responsibility to guard against
 - Logged, triaged, and tracked defects through their full lifecycle
-
-**Timeline:** `[Add Duration]`
 
 ---
 
